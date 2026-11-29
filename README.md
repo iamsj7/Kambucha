@@ -39,11 +39,15 @@ Kambucha is an early preview, so don't rely on it as your only backup yet.
 | External drives | Built and covered by automated tests, not yet tried on a real drive |
 | Google Drive and OneDrive | Built and covered by automated tests, not yet tried with real accounts |
 | Very large folders | Not yet tested at full scale |
-| Signed and notarized download | Not available yet |
+| Download | [v1.0](https://github.com/iamsj7/Kambucha/releases/latest), signed but not yet notarized |
 
 ## Install
 
-There is no download yet, so you build the app yourself.
+### Download
+
+Download `Kambucha-1.0.zip` from the [latest release](https://github.com/iamsj7/Kambucha/releases/latest), unzip it and drag `Kambucha.app` into `/Applications`.
+
+The download is signed with an Apple Development certificate but is not notarized yet, so macOS refuses to open it the first time. Go to System Settings, Privacy & Security, and choose Open Anyway for Kambucha. If you'd rather not, build it yourself.
 
 ### Build from source
 
@@ -73,7 +77,7 @@ Always sign with the same identity. macOS ties Full Disk Access to the signature
 
 ### Install and first run
 
-Drag `dist/Kambucha.app` into `/Applications` and open it. The first-run screen walks you through background backups, Full Disk Access, notifications and your first folder. [docs/setup.md](docs/setup.md) covers each step.
+Open Kambucha from `/Applications`. If you built it yourself, drag `dist/Kambucha.app` there first. The first-run screen walks you through background backups, Full Disk Access, notifications and your first folder. [docs/setup.md](docs/setup.md) covers each step.
 
 ### Uninstall
 
